@@ -1,5 +1,5 @@
 ## WPILib VS Code
-1. Go to the [releases](https://github.com/wpilibsuite/allwpilib/tags) page.
+1. Go to the [releases](https://github.com/wpilibsuite/allwpilib/tags){:target="_blank"} page.
 2. Click on the latest release not marked alpha or beta.
 3. Scroll down to the bottom where the assests are located.
 4. Click on the appropriate link for your operating system (Windows on Dr. Beauchamp's computers).
@@ -11,3 +11,5 @@
 10. Click "Download for this computer only (fastest)". Press "Next" once the download is finished.
 11. Once the rest of the download is finished, press "Finish".
 12. You have now downloaded WPILib VS Code!!
+
+<a href="https://example.com" target="_blank" rel="noopener"><span>Example Text</span> </a>.
