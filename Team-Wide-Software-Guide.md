@@ -11,5 +11,3 @@
 10. Click "Download for this computer only (fastest)". Press "Next" once the download is finished.
 11. Once the rest of the download is finished, press "Finish".
 12. You have now downloaded WPILib VS Code!!
-
-<a href="https://example.com" target="_blank" rel="noopener"><span>Example Text</span> </a>.
